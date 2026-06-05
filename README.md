@@ -28,13 +28,6 @@ The thing is, an LLM that *sounds* right isn't the same as one that *is* right. 
 
 On top of that: LLM tool calling, agents, embeddings & vector search, and eval suites — shipped as FastAPI services on Cloud Run with scale-to-zero. I've shipped real things, too: apps live on Google Play and full-stack web services in production. Not a junior learning on your dime.
 
-## By the numbers
-
-<p align="center">
-  <img height="160" alt="Allen's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=allenwalker3&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight" />
-  <img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allenwalker3&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" />
-</p>
-
 ## Let's build something
 
 I take on select freelance projects — AI features you can actually trust, or full-stack apps shipped end to end. If you've got something that needs to ship, I'd like to hear about it.
