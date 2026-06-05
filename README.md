@@ -14,12 +14,26 @@ The thing is, an LLM that *sounds* right isn't the same as one that *is* right. 
 
 ## What I build with
 
-- **Front end:** JavaScript, React, React Native, TypeScript — web and mobile
-- **Back end:** Node.js, Python, PostgreSQL, MySQL, Docker
-- **AI:** LLM tool calling, agents, embeddings & vector search, eval suites
-- **Cloud:** AWS & Google Cloud — FastAPI on Cloud Run, scale-to-zero
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-I've shipped real things: apps live on Google Play, full-stack web services in production. Not a junior learning on your dime.
+On top of that: LLM tool calling, agents, embeddings & vector search, and eval suites — shipped as FastAPI services on Cloud Run with scale-to-zero. I've shipped real things, too: apps live on Google Play and full-stack web services in production. Not a junior learning on your dime.
+
+## By the numbers
+
+<p align="center">
+  <img height="160" alt="Allen's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=allenwalker3&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight" />
+  <img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allenwalker3&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" />
+</p>
 
 ## Let's build something
 
